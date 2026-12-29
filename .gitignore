@@ -1,0 +1,13 @@
+# Datos descargados: R/01_descarga.R los vuelve a bajar.
+datos/
+resultados/*.gpkg
+resultados/*.rds
+
+.Rproj.user/
+.Rhistory
+.RData
+
+# Material de trabajo local
+_bitacora/
+_rescatado/
+PROGRESO.md
